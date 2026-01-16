@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import Login from "./pages/Login";
 import Leads from "./pages/Leads";
 import LeadDetails from "./pages/LeadDetails";
-import Navbar from "./components/Navbar";
+import navbar from "./components/navbar";
 
 export default function App() {
   const user = localStorage.getItem("user");
